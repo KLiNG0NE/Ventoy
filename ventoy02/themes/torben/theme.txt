@@ -1,0 +1,16 @@
+
++ hbox{
+    left = 30%
+    top = 95%
+    width = 10%
+    height = 25
+    + label {text = "@VTOY_HOTKEY_TIP@" color = "blue" align = "left"}
+}
+
++ hbox{
+    left = 90%
+    top = 5
+    width = 10%
+    height = 25
+    + label {text = "@VTOY_MEM_DISK@" color = "red" align = "left"}
+}
