@@ -1,0 +1,22 @@
+{
+    "control": [
+        { "VTOY_DEFAULT_MENU_MODE": "1" },
+        { "VTOY_FILT_DOT_UNDERSCORE_FILE": "1" }
+    ],
+
+    "theme": {
+        "file": "/ventoy/theme/blur/theme.txt",
+        "gfxmode": "1920x1080"
+    },
+
+    "auto_install" : [
+        {
+            "image": "/ISO/cn_windows_server_2012_r2_vl_x64_dvd_2979220.iso",
+            "template": "/ventoy/script/windows_unattended.xml"
+        },
+        {
+            "image": "/000/centos.iso",
+            "template": "/ventoy/script/centos_kickstart.cfg"
+        }
+    ]
+}
