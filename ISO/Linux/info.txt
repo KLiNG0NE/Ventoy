@@ -1,0 +1,4 @@
+
+Linux-ISO-Dateien in diesen Ordner kopieren.
+
+Pro Distribution ein Unterordner.
