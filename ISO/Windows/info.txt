@@ -1,0 +1,8 @@
+Window-ISO-Dateien in diesen Ordner kopieren.
+
+Pro Version ein Unterordner.
+
+\LibreNT
+\ReactOS
+\Windows 11
+\Windows 10
