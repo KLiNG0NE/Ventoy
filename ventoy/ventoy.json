@@ -2,7 +2,7 @@
 
     "control": [
         { "VTOY_MENU_LANGUAGE": "de_DE" },
-        { "VTOY_DEFAULT_MENU_MODE": "0" },
+        { "VTOY_DEFAULT_MENU_MODE": "1" },
         { "VTOY_TREE_VIEW_MENU_STYLE": "0" },
         { "VTOY_FILT_DOT_UNDERSCORE_FILE": "1" },
         { "VTOY_SORT_CASE_SENSITIVE": "0" },
@@ -22,18 +22,17 @@
     ],
 
     "theme": {
-        "file": "/ventoy/themes/torben/theme.txt",
+        "file": [
+            "/ventoy/themes/torben/theme.txt",
+            "/ventoy/themes/great-lake/theme.txt"
+        ],
+        "default_file": 1,
         "gfxmode": "1920x1080",
         "display_mode": "GUI",
         "serial_param": "--unit=0 --speed=9600",
-        "ventoy_left": "1%",
-        "ventoy_top": "1%",
-        "ventoy_color": "#C0C0C0",
-        "fonts": [
-            "/ventoy/theme/blur/Hack-12.pf2",
-            "/ventoy/theme/blur/Hack-14.pf2",
-            "/ventoy/theme/blur/Hack-16.pf2"
-        ]
+        "ventoy_left": "4",
+        "ventoy_top": "4",
+        "ventoy_color": "#C0C0C0"
     },
 
     "auto_install" : [
@@ -89,12 +88,20 @@
             "class": "linux-mint"
         },
         {
+            "dir": "/ISO/Linux/LinuxMint",
+            "class": "linux-mint"
+        },
+        {
             "dir": "/ISO/Linux/Lubuntu",
             "class": "lubuntu"
         },
         {
             "dir": "/ISO/Linux/Manjaro",
             "class": "manjaro"
+        },
+        {
+            "dir": "/ISO/Linux/Mint",
+            "class": "linux-mint"
         },
         {
             "dir": "/ISO/Linux/MX Linux",
@@ -117,8 +124,12 @@
             "class": "tails"
         },
         {
+            "dir": "/ISO/Linux/Zorin OS",
+            "class": "zorin-os"
+        },
+        {
             "dir": "/ISO/Linux/ZorinOS",
-            "class": "zorinos"
+            "class": "zorin-os"
         },
         {
             "dir": "/ISO/Windows",
@@ -144,27 +155,31 @@
             "alias": "[Linux -->]"
         },
         {
-            "image": "/ISO/Linux/Linux MInt/linuxmint-22.3-cinnamon-64bit.iso",
+            "image": "/ISO/Linux/Linux Mint/linuxmint-22.*-cinnamon-64bit.iso",
+            "alias": "Linux Mint 22.x Cinnamon"
+        },
+        {
+            "image": "/ISO/Linux/Linux Mint/linuxmint-22.3-cinnamon-64bit.iso",
             "alias": "Linux Mint 22.3 Cinnamon"
         },
         {
-            "image": "/ISO/Linux/Linux MInt/linuxmint-22.3-cinnamon-64bit-de-********-****.iso",
-            "alias": "Linux Mint 22.3 Cinnamon (Deutsch)"
-        },
-        {
-            "image": "/ISO/Linux/Linux MInt/linuxmint-22.*-cinnamon-64bit-de-********-****.iso",
+            "image": "/ISO/Linux/Linux Mint/linuxmint-22.*-cinnamon-64bit-de-********-****.iso",
             "alias": "Linux Mint 22.x Cinnamon (Deutsch)"
         },
         {
-            "image": "/ISO/Linux/Linux MInt/linuxmint-27-cinnamon-64bit-beta.iso",
+            "image": "/ISO/Linux/Linux Mint/linuxmint-22.3-cinnamon-64bit-de-********-****.iso",
+            "alias": "Linux Mint 22.3 Cinnamon (Deutsch)"
+        },
+        {
+            "image": "/ISO/Linux/Linux Mint/linuxmint-27-cinnamon-64bit-beta.iso",
             "alias": "Linux Mint 27 Cinnamon (Beta)"
         },
         {
-            "image": "/ISO/Linux/Linux MInt/linuxmint-27-cinnamon-64bit.iso",
+            "image": "/ISO/Linux/Linux Mint/linuxmint-27-cinnamon-64bit.iso",
             "alias": "Linux Mint 27 Cinnamon"
         },
         {
-            "image": "/ISO/Linux/Linux MInt/linuxmint-27.*-cinnamon-64bit.iso",
+            "image": "/ISO/Linux/Linux Mint/linuxmint-27.*-cinnamon-64bit.iso",
             "alias": "Linux Mint 27.x Cinnamon"
         },
         {
@@ -195,6 +210,78 @@
             "image": "/ISO/Windows/LiberNT-clang-amd64-release-***********.iso",
             "alias": "LiberNT x86-64 (Inst.)"
         }
-    ]
+    ],
+
+    "menu_tip": {
+      "left": "20%",
+      "top": "85%",
+      "color": "black",
+      "tips": [
+          {
+              "dir": "/ISO/Antivirus",
+              "tip": "Bootbare Antivirussysteme"
+          },
+          {
+              "dir": "/ISO/Antivirus/Kaspersky Rescue Disk",
+              "tip": "<www.kaspersky.de/downloads/free-rescue-disk>"
+          },
+          {
+              "dir": "/ISO/Linux",
+              "tip": "Linux-Distributionen"
+          },
+          {
+              "dir": "/ISO/Linux/Linux Mint",
+              "tip": "Einsteigerfreundliche Linux-Distribution"
+          },
+          {
+              "image": "/ISO/Linux/Linux Mint/linuxmint-**-cinnamon-64bit-beta.iso",
+              "tip": "Linux Mint Cinnamon Beta-Version | <linuxmint.com>"
+          },
+          {
+              "image": "/ISO/Linux/Linux Mint/linuxmint-**-cinnamon-64bit.iso",
+              "tip": "Linux Mint Cinnamon | <linuxmint.com>"
+          },
+          {
+              "image": "/ISO/Linux/Linux Mint/linuxmint-**.*-cinnamon-64bit.iso",
+              "tip": "Linux Mint Cinnamon | <linuxmint.com>"
+          },
+          {
+              "image": "/ISO/Linux/Linux Mint/linuxmint-**-cinnamon-64bit-de-********-****.iso",
+              "tip": "Linux Mint Cinnamon Deutsch | <www.linuxmintusers.de>"
+          },
+          {
+              "image": "/ISO/Linux/Linux Mint/linuxmint-**.*-cinnamon-64bit-de-********-****.iso",
+              "tip": "Linux Mint Cinnamon Deutsch <www.linuxmintusers.de>"
+          },
+          {
+              "dir": "/ISO/Linux/MX Linux",
+              "tip": "Linux-Distribution für ältere Rechner"
+          },
+          {
+              "image": "/ISO/Linux/MX Linux/MX-**.*_Xfce_x64.iso",
+              "tip": "MX Linux mit Xfce-Desktop <mxlinux.org>"
+          },
+          {
+              "dir": "/ISO/Linux/Zorin OS",
+              "tip": "Einsteigerfreundl. Linux-Distribution im Windows-ähnlichen Design"
+          },
+          {
+              "image": "/ISO/Linux/Zorin OS/Zorin-OS-**.*-Core-64-bit.iso",
+              "tip": "Core-Version <zorin.com>"
+          },
+          {
+              "dir": "/ISO/Windows",
+              "tip": "Windows-Betriebssysteme"
+          },
+          {
+              "dir": "/ISO/Windows/LiberNT",
+              "tip": "Windows-11-Klon basierend aud ReactOS"
+          },
+          {
+              "image": "/ISO/Windows/LiberNT/LiberNT-clang-amd64-release-***********.iso",
+              "tip": "LiberNT x86 \"Beta\" <libernt.com>"
+          }
+      ]
+    }
 
 }
