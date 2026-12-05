@@ -5,4 +5,4 @@
 
 ![Screenshot](screenshot.jpg)
 
-*Screenshot*
+*Screenshot des Themes*
