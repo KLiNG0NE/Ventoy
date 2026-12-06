@@ -20,6 +20,10 @@ Dieses Projekt basiert darauf, dass **Ventoy** bereits auf einem Speichermedium,
 Hier wird nur ein *angepasstes Bootmenü* für das Programm **Ventoy** angeboten. – Wer Support zum Boot-Prozess benötigt, sollte sich direkt an den Anbieter von Ventoy wenden:  
 [www.ventoy.net](https://www.ventoy.net/)
 
+## Quellen:
+
+- Liberation Fonts Ver. 2: [github.com](https://github.com/liberationfonts/liberation-fonts) (SIL Open Font License)
+
 ---
 
 [KLiNG0NE](https://github.com/KLiNG0NE) / [Ventoy](https://github.com/KLiNG0NE/Ventoy/)
