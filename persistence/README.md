@@ -8,7 +8,7 @@ Sie können gleichzeitig viele verschiedene Datendateien für unterschiedliche I
 
 ---
 
-## Übersicht
+### Übersicht
 
 1. [Unterstützte Distributionen](#1-unterstützte-distributionen)
 2. [JSON-Konfiguration](#2-json-konfiguration)
