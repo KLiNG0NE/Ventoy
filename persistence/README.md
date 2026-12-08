@@ -1,6 +1,6 @@
 # Ventoy Persistence Plugin
 
-Viele Distributionen (wie Ubuntu, MX, LinuxMint …) bieten eine Persistenzfunktion an. Damit lassen sich alle Änderungen, die Sie am Live-System vornehmen, speichern, sodass sie beim nächsten Start des Systems noch vorhanden sind. Normalerweise erstellen wir dafür eine separate Partition, was jedoch nicht besonders flexibel ist.
+Viele Distributionen (wie Ubuntu, MX, LinuxMint …) bieten eine *Persistenzfunktion* an. Damit lassen sich alle Änderungen, die Sie am Live-System vornehmen, speichern, sodass sie beim nächsten Start des Systems noch vorhanden sind. Normalerweise erstellen wir dafür eine separate Partition, was jedoch nicht besonders flexibel ist.
 
 Nun bietet Ventoy hier eine neue Funktion. Sie müssen weder eine Partition erstellen noch einen Persistenz-Boot-Parameter hinzufügen. Legen Sie einfach eine Persistenz-Datendatei in der ersten Partition ab und teilen Sie Ventoy dies über die JSON-Konfiguration mit – das ist schon alles.
 
