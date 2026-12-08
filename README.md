@@ -22,7 +22,11 @@ Hier wird nur ein *angepasstes Bootmenü* für das Programm **Ventoy** angeboten
 
 ## Quellen:
 
-- Liberation Fonts Ver. 2: [github.com](https://github.com/liberationfonts/liberation-fonts) (SIL Open Font License)
+Dieses Projekt/Repository nutzt folgende Quellen:
+
+- **Ventoy:** [www.ventoy.net](https://www.ventoy.net/ "https://www.ventoy.net")
+- **Liberation Fonts Ver. 2:** [github.com](https://github.com/liberationfonts/liberation-fonts "ttps://github.com") ([SIL Open Font License](https://openfontlicense.org/open-font-license-official-text/ "https://openfontlicense.org"))
+- **OpenMoji:** [openmoji.org](https://openmoji.org/ "https://openmoji.org") (Creative Commons Share Alike License 4.0 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/ "https://creativecommons.org")))
 
 ---
 
