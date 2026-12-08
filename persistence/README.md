@@ -15,8 +15,8 @@ Sie können gleichzeitig viele verschiedene Datendateien für unterschiedliche I
 3. [Multi-Mode](#3-multi-mode)
 4. [Backend-Image-Datei](#4-backend-image-datei)
 5. [Persistente DAT-Datei erweitern](#5-persistente-dat-datei-erweitern)
-6. [Persistente DAT-Datei verkleinern](#6-persistente-dat-datei-verkleinern-1053)
-7. [Abfrage vor dem Start](#7-abfrage-vor-dem-start-1012)
+6. [Persistente DAT-Datei verkleinern](#6-persistente-dat-datei-verkleinern-1053) (1.0.53+)
+7. [Abfrage vor dem Start](#7-abfrage-vor-dem-start-1012) (1.0.12+)
 
 ---
 
