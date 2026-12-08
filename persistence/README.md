@@ -6,6 +6,20 @@ Nun bietet Ventoy hier eine neue Funktion. Sie müssen weder eine Partition erst
 
 Sie können gleichzeitig viele verschiedene Datendateien für unterschiedliche ISO-Dateien ablegen. Sie können eine Datendatei auch für verschiedene ISO-Dateien gemeinsam nutzen, sofern dies von den Distributionen unterstützt wird. Selbst wenn Sie mehr als eine Datendatei für eine ISO-Datei angeben, stellt Ventoy vor dem Start ein Auswahlmenü bereit.
 
+---
+
+## Übersicht
+
+1. [Unterstützte Distributionen](#1-unterstützte-distributionen)
+2. [JSON-Konfiguration](#2-json-konfiguration)
+3. [Multi-Mode](#3-multi-mode)
+4. [Backend-Image-Datei](#4-backend-image-datei)
+5. [Persistente DAT-Datei erweitern](#5-persistente-dat-datei-erweitern)
+6. [Persistente DAT-Datei verkleinern](#6-persistente-dat-datei-verkleinern-1053)
+7. [Abfrage vor dem Start](#7-abfrage-vor-dem-start-1012)
+
+---
+
 ## 1. Unterstützte Distributionen
 
 | Distro        | Getestete ISO                        | Bezeichnung | Anmerkungen                                                             |
