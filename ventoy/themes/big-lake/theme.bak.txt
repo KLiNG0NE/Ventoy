@@ -1,0 +1,103 @@
+
+# Datei: theme.txt
+# Datum: 2026-12-06
+# Info:  Ein Theme für Ventoy
+
+# Globale Eigenschaften
+
+# Hintergrundbild
+desktop-image: "background.png"
+desktop-color: "#6A8C8F"
+
+# Titel / Überschrift
+title-text: " "
+title-font: "Liberation Mono Regular 24"
+title-color: "#000000"
+
+message-font: "Liberation Mono Regular 24"
+message-color: "#f2f2f2"
+
+# Konsole
+terminal-box: "terminal_box_*.png"
+
+# Menü-Tipps
+menu-tip-left: "20%+4"
+menu-tip-top: "80%+4"
+menu-tip-color: "black"
+
+# Ventoy-spezifische Eigenschaften
+# Funktionstasten
++ hbox{
+    left = 30%
+    top = 95%
+    width = 40%
+    height = 24
+    + label {text = "@VTOY_HOTKEY_TIP@" color = "black" align = "center"}
+}
+
++ hbox{
+    left = 90%
+    top = 8
+    width = 10%
+    height = 24
+    + label {text = "@VTOY_MEM_DISK@" color = "red" align = "left"}
+}
+
++ hbox{ 
+    left = 90%
+    top = 32 
+    width = 10%
+    height = 24
+    + label {text = "@VTOY_ISO_RAW@" color = "red" align = "left"} 
+}
+
++ hbox{ 
+    left = 90%
+    top = 56 
+    width = 10%
+    height = 24
+    + label {text = "@VTOY_ISO_UEFI_DRV@" color = "red" align = "left"} 
+}
+
++ hbox{ 
+    left = 90%
+    top = 80
+    width = 10%
+    height = 24
+    + label {text = "@VTOY_WIMBOOT_MODE@" color = "#ffa200" align = "left"}
+}
+
+# Das Boot-Menü anzeigen
++ boot_menu {
+  text = " "
+  left = 20%
+  width = 60%
+  top = 20%
+  height = 60%
+  menu_pixmap_style = "menu_*.png"
+  item_font = "Liberation Mono Regular 24"  
+  item_color = "#E5E5E5"  
+  item_height = 32
+  item_spacing = 4
+  item_padding = 8
+  selected_item_font = "Liberation Mono Regular 24"
+  selected_item_color= "#000"
+  selected_item_pixmap_style = "select_*.png"
+  item_icon_space = 20
+  scrollbar = true
+  scrollbar_width = 20
+  scrollbar_thumb = "slider_*.png"
+}
+
+
++ progress_bar {
+  id = "__timeout__"
+  text = "@TIMEOUT_NOTIFICATION_LONG@"
+  left = 20%
+  width = 60%
+  top = 85%
+  height = 24
+  text_color = "#000"
+  bar_style = "*"
+  highlight_style = "*"
+}
