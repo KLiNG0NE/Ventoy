@@ -30,4 +30,4 @@ Dieses Projekt/Repository nutzt folgende Quellen:
 
 ---
 
-[KLiNG0NE](https://github.com/KLiNG0NE) / [Ventoy](https://github.com/KLiNG0NE/Ventoy/)
+[KLiNG0NE](https://github.com/kling0ne "KLiNG0NE") / [Ventoy](https://github.com/kling0ne/Ventoy "KLiNG0NE / Ventoy")
