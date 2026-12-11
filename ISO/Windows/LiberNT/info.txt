@@ -1,0 +1,18 @@
+
+LiberNT
+
+
+Version:
+nt10.0-046-2717
+
+Build-Datum:
+9. Dezember 2026
+
+Datei:
+LiberNT-clang-amd64-release-74ea3587464.iso
+
+Dies ist ein früher experimenteller Build und manches funktioniert vielleicht noch nicht. Wir empfehlen ihn in einer virtuellen Maschine oder auf einem Zweitrechner auszuprobieren.
+
+---
+
+https://libernt.com/de/
