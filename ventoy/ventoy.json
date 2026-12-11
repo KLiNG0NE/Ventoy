@@ -23,7 +23,7 @@
 
     "theme": {
         "file": [
-            "/ventoy/themes/torben/theme.txt",
+            "/ventoy/themes/big-lake/theme.txt",
             "/ventoy/themes/great-lake/theme.txt"
         ],
         "default_file": 1,
@@ -33,8 +33,8 @@
         "ventoy_top": "4",
         "ventoy_color": "#C0C0C0",
         "fonts": [
-            "/ventoy/themes/torben/liberation-mono-18.pf2",
-            "/ventoy/themes/torben/liberation-mono-24.pf2"
+            "/ventoy/themes/big-lake/liberation-mono-18.pf2",
+            "/ventoy/themes/big-lake/liberation-mono-24.pf2"
         ]
     },
 
@@ -49,11 +49,11 @@
     "auto_install" : [
         {
             "image": "/ISO/Windows/de-de_windows_server_2025_updated_oct_2026_x64_dvd_005af0c9.iso",
-            "template": "/ventoy/script/windows_unattended.xml"
+            "template": "/ventoy/auto_install/windows_unattended.xml"
         },
         {
             "image": "/000/centos.iso",
-            "template": "/ventoy/script/centos_kickstart.cfg"
+            "template": "/ventoy/auto_install/centos_kickstart.cfg"
         }
     ],
 
